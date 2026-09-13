@@ -1,0 +1,33 @@
+import { Inter, Archivo } from "next/font/google";
+import { notFound } from "next/navigation";
+import "../globals.css";
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const archivo = Archivo({
+  subsets: ["latin"],
+  weight: ["700", "800", "900"],
+  variable: "--font-archivo",
+  display: "swap",
+});
+
+export default async function LangLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  if (lang !== "en" && lang !== "es") notFound();
+  return (
+    <html lang={lang} className={`${inter.variable} ${archivo.variable}`}>
+      <body>{children}</body>
+    </html>
+  );
+}
