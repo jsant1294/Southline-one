@@ -26,7 +26,7 @@ export const homeLinks = (lang: Lang) => ({
 type HomeDict = {
   nav: { services: string; companies: string; shop: string; contact: string; check: string; menu: string; close: string };
   hero: { h1: readonly string[]; place: string; primary: string; secondary: string; alt: string };
-  about: { lead: string; body: string };
+  about: { lead: string; body: string; alt: string };
   services: { h: string; ctas: readonly string[] };
   companies: {
     h: string;
@@ -44,8 +44,8 @@ export const home: Record<Lang, HomeDict> = {
   en: {
     nav: { services: "Services", companies: "Companies", shop: "The shop", contact: "Contact", check: "Free Visibility Check", menu: "Menu", close: "Close" },
     hero: {
-      h1: ["Get found.", "Get connected.", "Grow."],
-      place: "Metro Atlanta. English and Spanish.",
+      h1: ["Get found.", "Build trust.", "Grow."],
+      place: "Small business growth company. Metro Atlanta. English and Spanish.",
       primary: "Get my free Visibility Check",
       secondary: "Call 470-835-8620",
       alt: "Two men reviewing printed proofs at a table in a production studio",
@@ -53,11 +53,12 @@ export const home: Record<Lang, HomeDict> = {
     about: {
       lead: "Southline One is the company behind SnapLink.",
       body: "We help local businesses show up where customers are looking, then give them the tools to turn that attention into calls, bookings and sales. Strategy, software and hardware, all from one partner.",
+      alt: "Downtown Atlanta skyline at night",
     },
     services: { h: "What does your business need right now?", ctas: ["Get my free Visibility Check", "Message us about a project", "See the business platform"] },
     companies: {
       h: "What we've built",
-      snaplink: { k: "SnapLink", d: "One tap opens your whole business: profile, reviews, booking, payments and estimates. Your customer never downloads an app.", cta: "Visit SnapLink", alt: "Black SnapLink card with gold lettering resting on black marble" },
+      snaplink: { k: "SnapLink", d: "One tap opens your whole business: profile, reviews, booking, payments and estimates. Your customer never downloads an app.", cta: "Visit SnapLink", alt: "Black SnapLink card with a gold SL crown logo standing on black stone" },
       living: { k: "Southline Living", d: "Where homeowners find ideas for every room, and the local pros who can build them.", cta: "Visit Southline Living", alt: "Warm open living room and kitchen with a fireplace" },
       solo: { k: "SnapLink Solo", d: "A profile and a tap card of your own. You don't need to own a business.", cta: "Visit SnapLink Solo" },
       pulse: { k: "SnapLink Pulse", d: "Video commercials and AI brand ambassadors, in campaigns you can measure.", cta: "Visit SnapLink Pulse" },
@@ -80,15 +81,15 @@ export const home: Record<Lang, HomeDict> = {
       d: "We design it, print it, cut it and program it ourselves. What your customer holds matches what they see on their phone.",
       items: ["NFC cards and tags", "Counter stands", "Business cards", "Signs and decals", "Branded apparel"],
       cta: "Message us about a project",
-      alt: "Black and gold branded notebook, business cards, envelope, tags and keychain on a dark stone table",
+      alt: "Close view of the gold SL crown logo and NFC mark on a black card",
     },
-    contact: { h: "Tell us about your business.", d: "Call, text or message us in English or Spanish.", call: "Call", text: "Text us", wa: "WhatsApp", check: "Get my free Visibility Check", alt: "Downtown Atlanta skyline and highway at night" },
+    contact: { h: "Tell us about your business.", d: "Call, text or message us in English or Spanish.", call: "Call", text: "Text us", wa: "WhatsApp", check: "Get my free Visibility Check", alt: "Light trails from evening traffic on an Atlanta highway" },
   },
   es: {
     nav: { services: "Servicios", companies: "Empresas", shop: "El taller", contact: "Contacto", check: "Revisión gratis", menu: "Menú", close: "Cerrar" },
     hero: {
-      h1: ["Que te encuentren.", "Conéctate.", "Crece."],
-      place: "Metro Atlanta. En inglés y español.",
+      h1: ["Que te encuentren.", "Genera confianza.", "Crece."],
+      place: "Crecimiento para pequeños negocios. Metro Atlanta. En inglés y español.",
       primary: "Quiero mi revisión gratis",
       secondary: "Llama al 470-835-8620",
       alt: "Dos hombres revisan pruebas impresas en la mesa de un estudio de producción",
@@ -96,11 +97,12 @@ export const home: Record<Lang, HomeDict> = {
     about: {
       lead: "Southline One es la empresa detrás de SnapLink.",
       body: "Ayudamos a los negocios locales a aparecer donde los clientes están buscando, y les damos las herramientas para convertir esa atención en llamadas, citas y ventas. Estrategia, software y hardware, todo con un solo socio.",
+      alt: "El centro de Atlanta de noche",
     },
     services: { h: "¿Qué necesita tu negocio ahora mismo?", ctas: ["Quiero mi revisión gratis", "Escríbenos sobre tu proyecto", "Ver la plataforma de negocio"] },
     companies: {
       h: "Lo que hemos creado",
-      snaplink: { k: "SnapLink", d: "Un toque abre todo tu negocio: perfil, reseñas, citas, pagos y cotizaciones. Tu cliente no descarga ninguna app.", cta: "Visitar SnapLink", alt: "Tarjeta SnapLink negra con letras doradas sobre mármol negro" },
+      snaplink: { k: "SnapLink", d: "Un toque abre todo tu negocio: perfil, reseñas, citas, pagos y cotizaciones. Tu cliente no descarga ninguna app.", cta: "Visitar SnapLink", alt: "Tarjeta SnapLink negra con el logo SL y su corona dorada sobre piedra negra" },
       living: { k: "Southline Living", d: "Donde los dueños de casa encuentran ideas para cada espacio, y a los profesionales locales que las hacen realidad.", cta: "Visitar Southline Living", alt: "Sala y cocina abiertas y cálidas con chimenea" },
       solo: { k: "SnapLink Solo", d: "Tu propio perfil y tu propia tarjeta. No necesitas tener un negocio.", cta: "Visitar SnapLink Solo" },
       pulse: { k: "SnapLink Pulse", d: "Comerciales en video y embajadores de marca con IA, en campañas que puedes medir.", cta: "Visitar SnapLink Pulse" },
@@ -123,8 +125,8 @@ export const home: Record<Lang, HomeDict> = {
       d: "Nosotros lo diseñamos, imprimimos, cortamos y programamos. Lo que tu cliente tiene en la mano combina con lo que ve en su teléfono.",
       items: ["Tarjetas y etiquetas NFC", "Soportes de mostrador", "Tarjetas de presentación", "Letreros y calcomanías", "Ropa con tu marca"],
       cta: "Escríbenos sobre tu proyecto",
-      alt: "Libreta, tarjetas, sobre, etiquetas y llavero en negro y dorado sobre una mesa de piedra oscura",
+      alt: "Detalle del logo SL con corona dorada y el símbolo NFC en una tarjeta negra",
     },
-    contact: { h: "Cuéntanos de tu negocio.", d: "Llama, manda un texto o escríbenos en inglés o español.", call: "Llamar", text: "Mandar texto", wa: "WhatsApp", check: "Quiero mi revisión gratis", alt: "El centro de Atlanta y la autopista de noche" },
+    contact: { h: "Cuéntanos de tu negocio.", d: "Llama, manda un texto o escríbenos en inglés o español.", call: "Llamar", text: "Mandar texto", wa: "WhatsApp", check: "Quiero mi revisión gratis", alt: "Luces del tráfico nocturno en una autopista de Atlanta" },
   },
 };

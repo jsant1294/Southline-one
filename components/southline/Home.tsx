@@ -47,12 +47,15 @@ export default function Home({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <div className={s.stone}>
-          <section className={`${s.wrap} ${s.about}`}>
+        <section className={s.about}>
+          <div className={s.aboutPic}><Image src="/home/atlanta.webp" alt={h.about.alt} fill sizes="100vw" /></div>
+          <div className={`${s.wrap} ${s.aboutIn}`}>
             <p className={s.aboutLead}>{h.about.lead}</p>
             <p className={s.aboutBody}>{h.about.body}</p>
-          </section>
+          </div>
+        </section>
 
+        <div className={s.stone}>
           <section id="router" className={`${s.wrap} ${s.services}`} aria-labelledby="services-h">
             <h2 id="services-h">{h.services.h}</h2>
             <div>
@@ -73,7 +76,7 @@ export default function Home({ lang }: { lang: Lang }) {
           <h2 id="companies-h" className={s.wrap}>{c.h}</h2>
 
           <article className={`${s.feature} ${s.snap}`}>
-            <div className={s.featurePic}><Image src="/home/snaplink-card.webp" alt={c.snaplink.alt} fill sizes="100vw" /></div>
+            <div className={s.featurePic}><Image src="/home/snaplink-crown-card.webp" alt={c.snaplink.alt} fill sizes="100vw" /></div>
             <div className={s.featureIn}>
               <h3>{c.snaplink.k}</h3>
               <p>{c.snaplink.d}</p>
@@ -120,7 +123,7 @@ export default function Home({ lang }: { lang: Lang }) {
 
         <section id="shop" className={s.stone} aria-labelledby="shop-h">
           <div className={s.shop}>
-            <div className={s.shopPic}><Image src="/home/shop.webp" alt={h.shop.alt} fill sizes="(max-width: 899px) 100vw, 55vw" /></div>
+            <div className={s.shopPic}><Image src="/home/shop-crown.webp" alt={h.shop.alt} fill sizes="(max-width: 899px) 100vw, 50vw" /></div>
             <div className={s.shopIn}>
               <h2 id="shop-h">{h.shop.h}</h2>
               <p>{h.shop.d}</p>
@@ -134,7 +137,7 @@ export default function Home({ lang }: { lang: Lang }) {
         <ProofStrip t={t} />
 
         <section id="contact" className={s.contact} aria-labelledby="contact-h">
-          <div className={s.contactPic}><Image src="/home/atlanta.webp" alt={h.contact.alt} fill sizes="100vw" /></div>
+          <div className={s.contactPic}><Image src="/home/atlanta-highway.webp" alt={h.contact.alt} fill sizes="100vw" /></div>
           <div className={s.contactIn}>
             <h2 id="contact-h">{h.contact.h}</h2>
             <p>{h.contact.d}</p>
@@ -151,7 +154,7 @@ export default function Home({ lang }: { lang: Lang }) {
       <footer className={s.footer}>
         <div className={`${s.wrap} ${s.footerIn}`}>
           <div>
-            <p className={s.logo}>Southline <span>One</span></p>
+            <p className={s.footerLogo}><Image src="/home/sl-one-logo.webp" alt="Southline One" width={208} height={272} /></p>
             <p>{t.footer.role}</p>
             <p>{t.footer.area}</p>
             <p><a href={routes.call}>{PHONE_DISPLAY}</a></p>

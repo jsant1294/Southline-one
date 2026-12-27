@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { Lang } from "@/lib/content";
@@ -35,7 +36,8 @@ export default function HomeHeader({ lang }: { lang: Lang }) {
     <header className={s.header}>
       <div className={s.headerIn}>
         <Link href={`/${lang}`} className={s.logo}>
-          Southline <span>One</span>
+          <Image src="/home/sl-one-mark.webp" alt="" width={192} height={210} priority />
+          <Image src="/home/southline-one-wordmark.webp" alt="Southline One" width={818} height={70} priority />
         </Link>
         <nav className={s.nav} aria-label="Primary">
           {items.map((x) => (
