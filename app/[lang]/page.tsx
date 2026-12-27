@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Landing from "@/components/Landing";
+import Home from "@/components/southline/Home";
 import type { Lang } from "@/lib/content";
 
 const SITE = "https://www.southlineone.com"; // final production domain
@@ -64,7 +64,7 @@ export default async function Page({
   if (lang !== "en" && lang !== "es") notFound();
   return (
     <>
-      <Landing lang={lang as Lang} />
+      <Home lang={lang as Lang} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -74,7 +74,9 @@ export default async function Page({
             name: "Southline One",
             url: SITE,
             slogan: "Creator of SnapLink",
+            telephone: "+1-470-835-8620",
             areaServed: "Metro Atlanta",
+            knowsLanguage: ["en", "es"],
             brand: { "@type": "Brand", name: "SnapLink" },
           }),
         }}

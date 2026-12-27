@@ -36,13 +36,13 @@ export const content: Record<Lang, Dict> = {
   en: {
     nav: { growth: "Growth Services", snaplink: "SnapLink", studio: "SnapLink Studio", cta: "Grow My Business" },
     hero: {
-      eyebrow: "Small Business Growth Partner — Metro Atlanta",
+      eyebrow: "Small Business Growth Partner",
       h1: ["MORE VISIBILITY.", "MORE TRUST.", "MORE CUSTOMERS.", "MORE GROWTH."],
       support:
-        "Southline One provides the strategy and hands-on services. SnapLink connects your digital presence, customer actions and physical touchpoints in one business system.",
+        "Southline builds your visibility and growth strategy. SnapLink turns it into customer action — online and in the real world.",
       primary: "Grow My Business",
       secondary: "Explore SnapLink",
-      tag: "English & Spanish  ·  Digital + Physical + AI",
+      tag: "ENGLISH + SPANISH · DIGITAL + PHYSICAL · AI-POWERED",
     },
     router: {
       heading: "What does your business need right now?",
@@ -106,13 +106,13 @@ export const content: Record<Lang, Dict> = {
   es: {
     nav: { growth: "Servicios de Crecimiento", snaplink: "SnapLink", studio: "SnapLink Studio", cta: "Hacer Crecer Mi Negocio" },
     hero: {
-      eyebrow: "Socio de Crecimiento para Pequeños Negocios — Metro Atlanta",
+      eyebrow: "Socio de Crecimiento para Pequeños Negocios",
       h1: ["MÁS VISIBILIDAD.", "MÁS CONFIANZA.", "MÁS CLIENTES.", "MÁS CRECIMIENTO."],
       support:
-        "Southline One aporta la estrategia y los servicios prácticos. SnapLink conecta tu presencia digital, las acciones de tus clientes y tus puntos de contacto físicos en un solo sistema de negocio.",
+        "Southline construye tu estrategia de visibilidad y crecimiento. SnapLink la convierte en acción del cliente — en línea y en el mundo real.",
       primary: "Hacer Crecer Mi Negocio",
       secondary: "Explorar SnapLink",
-      tag: "Inglés y Español  ·  Digital + Físico + IA",
+      tag: "INGLÉS + ESPAÑOL · DIGITAL + FÍSICO · CON IA",
     },
     router: {
       heading: "¿Qué necesita tu negocio ahora mismo?",
